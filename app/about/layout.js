@@ -1,6 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 
+export const metadata = {
+  title: "About us",
+  description: "This is a blog about page",
+};
+
 export default function AboutLayout({ children }) {
   return (
     <div>
