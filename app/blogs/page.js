@@ -1,3 +1,4 @@
+import Link from "next/link";
 import React from "react";
 
 export default function Blogs() {
@@ -19,9 +20,15 @@ export default function Blogs() {
       <ul>
         {blogs.map((blog) => (
           <li className="mb-5" key={blog.id}>
-            {blog.title}
+            <Link href={`/blogs/${blog.id}`}>{blog.title}</Link>
           </li>
         ))}
+        {/* <li className="mb-5" key={blogs[0].id}>
+          <Link href={`/blogs/${blogs[0].id}`}>{blogs[0].title}</Link>
+        </li>
+        <li className="mb-5" key={blogs[1].id}>
+          <Link href={`/blogs/${blogs[1].id}`}>{blogs[1].title}</Link>
+        </li> */}
       </ul>
     </main>
   );
